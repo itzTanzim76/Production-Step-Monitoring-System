@@ -4,15 +4,15 @@ A digital logic project that reads a step number from switches, shows it on a 7 
 
 ## Hardware
 
-![Working hardware on breadboard](images/hardware.png)
+![Working hardware on breadboard](hardware.png)
 
 ## Circuit Diagram
 
-![Circuit diagram](images/schematic.png)
+![Circuit diagram](schematic.png)
 
 ## Proteus Simulation
 
-![Simulation in Proteus](images/simulation.png)
+![Simulation in Proteus](simulation.png)
 
 ## How It Works
 
